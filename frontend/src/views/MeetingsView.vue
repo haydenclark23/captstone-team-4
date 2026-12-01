@@ -37,6 +37,6 @@ const meetings = [
     schedule: '1st Tuesday of every month - 7:00 PM',
     location: 'Post #20 Auxiliary Room, Russellville, AR',
     details: 'Planning session for veteran family support programs and local community outreach.'
-  },
+  }
 ]
 </script>
